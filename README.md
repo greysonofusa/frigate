@@ -2,9 +2,10 @@ This is an install script intended to be utilized post OS install for Debian 13.
 
 
 Home Assistat | http://${HOST_IP}:8123
-Frigate NVR |   http://${HOST_IP}:5000
-Ollama API  |   http://127.0.0.1:11434
-MQTT Broker |   127.0.0.1:1883
+Frigate NVR   | http://${HOST_IP}:500
+Ollama API    | http://127.0.0.1:11434
+MQTT Broker   | 127.0.0.1:1883
+
 REQUIRED MANUAL STEPS AFTER REBOOT:
 1. Complete HA onboarding at :8123
 2. Install HACS -> add Frigate NVR integration
